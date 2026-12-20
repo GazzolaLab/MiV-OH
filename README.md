@@ -1,7 +1,7 @@
 # _Mind in Vitro_ Open Hardware
 
 [![Static Badge](https://img.shields.io/badge/webpage-blue)](https://gazzolalab.github.io/MiV-OH/)
-![Static Badge](https://img.shields.io/badge/paper-white)
+[![Static Badge](https://img.shields.io/badge/paper-white)](https://doi.org/10.1002/advs.202306826)
 [![Static Badge](https://img.shields.io/badge/software-orange)](https://github.com/GazzolaLab/MiV-OS)
 
 ## Description
@@ -29,11 +29,17 @@ If you would like to post your own design on this repository, please open a pull
 If you are using these designs, please cite the following paper:
 
 ```
-@article{zhang2023,
-  title={Mind in Vitro platforms: Versatile, scalable, robust and open solutions to interfacing with living neurons},
-  author={Zhang, Dou, Kim, Upadhyay, Havert, Kang, Kazemi, and others},
-  journal={bioRxiv},
-  pages={2023--2028},
-  year={2023},
+@article{https://doi.org/10.1002/advs.202306826,
+author = {Zhang, Xiaotian and Dou, Zhi and Kim, Seung Hyun and Upadhyay, Gaurav and Havert, Daniel and Kang, Sehong and Kazemi, Kimia and Huang, Kai-Yu and Aydin, Onur and Huang, Raymond and Rahman, Saeedur and Ellis-Mohr, Austin and Noblet, Hayden A. and Lim, Ki H. and Chung, Hee Jung and Gritton, Howard J. and Saif, M. Taher A. and Kong, Hyun Joon and Beggs, John M. and Gazzola, Mattia},
+title = {Mind In Vitro Platforms: Versatile, Scalable, Robust, and Open Solutions to Interfacing with Living Neurons},
+journal = {Advanced Science},
+volume = {11},
+number = {11},
+pages = {2306826},
+keywords = {electrophysiology, in vitro neural interfaces, neural computing, open-source system},
+doi = {https://doi.org/10.1002/advs.202306826},
+url = {https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/advs.202306826},
+eprint = {https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/advs.202306826},
+year = {2024}
 }
 ```
